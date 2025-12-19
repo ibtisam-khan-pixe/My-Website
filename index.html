@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Developer portfolio showcasing projects, skills, and contact information.">
+  <meta name="author" content="Your Name">
+  <title>Your Name — Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <meta name="theme-color" content="#000000">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header>
+    <!-- Note: `main.js` will rebuild the header at runtime from `data.json`. Static header markup provides a fallback for no-JS or before fetch resolves. -->
+    <div class="header-inner container">
+      <a class="logo" href="/" aria-label="Home">
+        <span class="mark" aria-hidden="true"></span>
+        <span class="site-title">Your Name</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav role="navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="#about-me">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section id="hero" class="hero reveal">
+      <div class="hero-inner container">
+        <div class="hero-copy">
+          <p class="eyebrow small">Hello — I'm</p>
+          <h1 class="display">Your Name</h1>
+          <p class="lead">Front-end developer focused on accessible, high-contrast design and performant web interfaces.</p>
+          <div class="hero-cta">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn ghost" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1000&auto=format&fit=crop" alt="Profile photo" class="profile" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section id="about-me" class="reveal" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Me</h2>
+      <p>I build simple, thoughtful user interfaces and enjoy crafting performant, accessible experiences. I focus on vanilla JS, semantic HTML, and CSS variables for maintainable UI.</p>
+    </section>
+
+    <section id="projects" class="reveal" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+
+      <div class="project-controls demo-controls" aria-hidden="false">
+        <button class="demo-button" id="demo-toggle-nav" type="button">Toggle Nav</button>
+        <div class="project-filters" role="group" aria-label="Project filters">
+          <button class="demo-button active" data-filter="">All</button>
+          <button class="demo-button" data-filter="frontend">Frontend</button>
+          <button class="demo-button" data-filter="backend">Backend</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project card" data-category="frontend,ui">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop" alt="Project One screenshot" width="600" height="340" loading="lazy" class="project-image">
+            <figcaption>Project One — A concise description of what it does.</figcaption>
+          </figure>
+          <div class="card-body">
+            <h3>Project One</h3>
+            <p class="small">Tech: HTML • CSS • JavaScript</p>
+          </div>
+        </article>
+
+        <article class="project card" data-category="backend,api">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop" alt="Project Two screenshot" width="600" height="340" loading="lazy" class="project-image">
+            <figcaption>Project Two — Tools and a short summary.</figcaption>
+          </figure>
+          <div class="card-body">
+            <h3>Project Two</h3>
+            <p class="small">Tech: Node • Express • API</p>
+          </div>
+        </article>
+      </div> 
+
+    </section>
+
+    <section id="skills" class="reveal" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Skills</h2>
+      <ul>
+        <li>HTML5 &amp; Semantic Markup</li>
+        <li>CSS &amp; Responsive Design</li>
+        <li>Vanilla JavaScript</li>
+        <li>Accessibility (a11y) best practices</li>
+        <li>Performance &amp; Progressive Enhancement</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="reveal" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <form action="/form-endpoint" method="post" aria-label="Contact form">
+        <div>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+        </div>
+        <div>
+          <button type="submit">Send Message</button>
+        </div>
+      </form>
+      <p class="small">Prefer email? <a href="mailto:you@example.com">you@example.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container small center">
+      <p>&copy; 2025 Your Name — <a href="/privacy">Privacy</a></p>
+    </div>
+  </footer>
+
+  <noscript>
+    <div class="container small">JavaScript is disabled. The header may be static and some features might be limited.</div>
+  </noscript>
+
+  <script src="main.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
